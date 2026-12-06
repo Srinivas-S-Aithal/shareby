@@ -1,0 +1,18 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local runtime files
+/downloads/
+/server_files/
+*.part
+
+# Local environments and OS files
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Keep the GitHub-facing documentation in README.md
+EXPLANATION.md
